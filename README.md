@@ -20,7 +20,7 @@ I care less about moving fast than about clear structure, honest boundaries, and
 ### 🧰 Stack
 
 - **Backend** — Go, Node.js, Python, PHP
-- **Frontend** — HTML, CSS, JavaScript
+- **Frontend** — JS, Vite, Vue, React, Astro
 
 ### 🚀 Right now
 
