@@ -17,8 +17,6 @@ I've been writing server-side software for ten years. Started with **PHP**, then
 
 I care less about moving fast than about clear structure, honest boundaries, and code that can still be changed three years from now.
 
-Writing lives at **[poorcode.com](https://poorcode.com)**, and the open experiments at **[poorcode.com/labs](https://poorcode.com/labs)**.
-
 ### 🧰 Stack
 
 - **Backend** — Go, Node.js, Python, PHP
